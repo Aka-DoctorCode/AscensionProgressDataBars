@@ -1,12 +1,12 @@
-## Interface: 120105
+## Interface: 120107
 ## Title: Ascension Progress Data Bar
 ## Notes: Minimalistic replacement bars for reputation, experience, honor, housing favor and other. Create custom bars for other reputations tracking. Paragon and house upgrades reward availability reminder
 ## Author: AkaDoctorCode
 ## Category: Interface
-## Version: V59
+## Version: @project-version@
 ## SavedVariables: AscensionProgressDataBarsDB
-## RequiredDeps: AscensionSuit
-## IconTexture: Interface\AddOns\AscensionProgressDataBars\Media\AkaDoctorCode.png
+## RequiredDeps: AscensionFactory
+## IconTexture: Interface\AddOns\AscensionProgressDataBars\Media\AkaDoctorCode.jpeg
 ## X-Curse-Project-ID: 1401337
 ## X-Wago-ID: RNLk9EGo
 
